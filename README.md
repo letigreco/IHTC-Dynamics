@@ -40,7 +40,8 @@ PRJ_IHTCDYN/
 │   ├── policy_myopic.py       # Myopic policy implementation
 │   ├── policy_lookahead.py    # LookAhead policy implementation
 │── example.ipynb              # Jupyter Notebook for running experiments
-│── README.md                  # Project documentation
+│── README.md                  # read me
+└── Report_IHTC.pdf            # Project Report
 ```
 
 ---
@@ -93,3 +94,11 @@ To see how policies are evaluated and compared, open **example.ipynb**, which pr
 The output provides:
 - The number of mandatory and optional patients scheduled.
 - Differences between the policy and the reference solution.
+
+
+## Authors
+
+- Damiano Giallongo
+- Giancarlo D’Urso
+- Letizia Greco
+- Elia Zonta
